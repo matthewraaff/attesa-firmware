@@ -30,7 +30,9 @@ To look through the IC3 ROM in ImHex, load the [IC3 pattern](tooling/ic3_K348620
 
 ## How they were read
 
-Writeup, schematics, firmware and full credits coming soon
+I've written a [blog post](https://raaff.dev/posts/attesa) on the process of dumping and reverse engineering the ATTESA E-TS computer.
+
+Schematics and firmware coming soon
 
 Thanks to AlexJ and ets_phone_home.
 
